@@ -1,7 +1,7 @@
 <h1>Active Directory Home Lab</h1>
 
 <h2>Video Demonstration</h2>
- ### [YouTube Demonstration](https://youtu.be/7eJexJVCqJo)
+Coming Soon!!!! [YouTube Demonstration](https://youtu.be/7eJexJVCqJo)
 
 <h2>Description</h2>
 This repository contains steps on how to set up a basic home lab running Active Directory using Oracle Virtual Box. It also contains demonstrations of setting up a domain controller, configuring network adapters and installing essential services like DHCP and using a powershell script to create numerous user accounts. Check out the full 264 pages Part 1 and Part 2 Home Lab Directory PDF files for the full demonstration of this project (screenshots included inside PDF as well). 
